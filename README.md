@@ -9,10 +9,10 @@
 <img src="./assets/contact/website.svg" alt="Portfolio — coming soon">
 <a href="mailto:kumaranct88@gmail.com"><img src="./assets/contact/email.svg" alt="Email Tharanga"></a>
 <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="./assets/contact/linkedin.svg" alt="LinkedIn"></a>
-<a href="https://github.com/TharangaKumara?tab=repositories"><img src="./assets/contact/projects.svg" alt="Projects and repositories"></a>
+<a href="https://github.com/rootslk?tab=repositories"><img src="./assets/contact/projects.svg" alt="Projects and repositories"></a>
 
-<a href="https://github.com/TharangaKumara?tab=followers"><img src="https://img.shields.io/github/followers/TharangaKumara?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=526cc3" alt="Live GitHub follower count"></a>
-<a href="https://github.com/TharangaKumara?tab=repositories"><img src="https://img.shields.io/github/stars/TharangaKumara?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=7556b8" alt="Live GitHub repository star count"></a>
+<a href="https://github.com/rootslk?tab=followers"><img src="https://img.shields.io/github/followers/rootslk?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=526cc3" alt="Live GitHub follower count"></a>
+<a href="https://github.com/rootslk?tab=repositories"><img src="https://img.shields.io/github/stars/rootslk?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=7556b8" alt="Live GitHub repository star count"></a>
 
 <img src="./assets/typing.gif" width="100%" alt="Understand the problem first. Design with strong fundamentals. Use AI as engineering leverage. Deliver sustainable, maintainable solutions.">
 
@@ -106,12 +106,12 @@ Public demos and integration examples from my own GitHub repositories:
 
 | Repository | What it explores |
 | :--- | :--- |
-| [dis-demo-nextjs-starter-template](https://github.com/TharangaKumara/dis-demo-nextjs-starter-template) | A Next.js digital birth register demonstration for Sri Lanka's integration sandbox. |
-| [dis-mock-opencrvs-core](https://github.com/TharangaKumara/dis-mock-opencrvs-core) | Mock OpenCRVS core integration service. |
-| [dis-mock-opencrvs-country-config](https://github.com/TharangaKumara/dis-mock-opencrvs-country-config) | Mock country configuration service for OpenCRVS. |
-| [dis-mock-mosip-integration](https://github.com/TharangaKumara/dis-mock-mosip-integration) | MOSIP integration mock for sandbox demonstrations. |
+| [dis-demo-nextjs-starter-template](https://github.com/rootslk/dis-demo-nextjs-starter-template) | A Next.js digital birth register demonstration for Sri Lanka's integration sandbox. |
+| [dis-mock-opencrvs-core](https://github.com/rootslk/dis-mock-opencrvs-core) | Mock OpenCRVS core integration service. |
+| [dis-mock-opencrvs-country-config](https://github.com/rootslk/dis-mock-opencrvs-country-config) | Mock country configuration service for OpenCRVS. |
+| [dis-mock-mosip-integration](https://github.com/rootslk/dis-mock-mosip-integration) | MOSIP integration mock for sandbox demonstrations. |
 
-[Browse all my public repositories →](https://github.com/TharangaKumara?tab=repositories)
+[Browse all my public repositories →](https://github.com/rootslk?tab=repositories)
 
 ## Exploring next
 
@@ -128,7 +128,7 @@ I'm curious about future-ready systems, human-centred AI, IoT and robotics. I al
 
 ## GitHub activity
 
-The follower and star badges above are live public GitHub metrics. [Explore my contribution calendar and activity](https://github.com/TharangaKumara?tab=overview#js-contribution-activity-description) below.
+The follower and star badges above are live public GitHub metrics. [Explore my contribution calendar and activity](https://github.com/rootslk?tab=overview#js-contribution-activity-description) below.
 
 ---
 
