@@ -1,141 +1,110 @@
-<div align="center">
+<h1 align="center">Hey, I'm Tharanga Kumara <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="Developer" height="30" width="40"></h1>
 
-<img src="./assets/hero.gif" width="100%" alt="RootSLK | Tharanga Kumara | Technical Team Lead and Solution Architect. AI-driven, grounded in fundamentals, built to last. Animated layered system architecture.">
+<p align="center">
+  <strong>Technical Team Lead · Solution Architect · AI-Driven Developer</strong><br>
+  AI-driven. Grounded in fundamentals. Built to last.
+</p>
 
-<strong>Technical Team Lead · Solution Architect · AI-Driven Developer · Problem Solver</strong>
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated developer banner" width="500">
+</p>
 
-<em>Rooted in Sri Lanka. Engineering sustainable solutions for a changing world.</em>
+## 📌 About Me
 
-<img src="./assets/contact/website.svg" alt="Portfolio — coming soon">
-<a href="mailto:kumaranct88@gmail.com"><img src="./assets/contact/email.svg" alt="Email Tharanga"></a>
-<a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="./assets/contact/linkedin.svg" alt="LinkedIn"></a>
-<a href="https://github.com/rootslk?tab=repositories"><img src="./assets/contact/projects.svg" alt="Projects and repositories"></a>
+- 🌏 Based in Sri Lanka, building sustainable, reliable software solutions.
+- 💡 Problem solver with over nine years of software engineering experience.
+- 🧠 I use AI to accelerate development while keeping architecture, testing, security and engineering fundamentals first.
+- 🌱 Curious about nature, human-centred AI, IoT and robotics.
 
-<a href="https://github.com/rootslk?tab=followers"><img src="https://img.shields.io/github/followers/rootslk?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=526cc3" alt="Live GitHub follower count"></a>
-<a href="https://github.com/rootslk?tab=repositories"><img src="https://img.shields.io/github/stars/rootslk?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=7556b8" alt="Live GitHub repository star count"></a>
+## 🛠️ Languages & Tools
 
-<img src="./assets/typing.gif" width="100%" alt="Understand the problem first. Design with strong fundamentals. Use AI as engineering leverage. Deliver sustainable, maintainable solutions.">
-
-</div>
-
-## What drives me
-
-I'm **Tharanga Kumara**, a technical team lead and solution architect with over nine years of software engineering experience. I love understanding complex problems, designing practical solutions and helping teams deliver them with confidence.
-
-I embrace AI-assisted development without sacrificing the fundamentals: good system design, readable code, testing, security and human judgement. To me, sustainable development means considering both the people who rely on a system today and those who will maintain it tomorrow.
-
-<img src="./assets/principles.svg" width="100%" alt="Purpose: solve meaningful problems, value over novelty. Fundamentals: architecture, quality and security; AI augments engineering judgement. Impact: build for long-term value, maintainable, efficient and sustainable.">
-
-## Where I add value
-
-| Discipline | How I approach it |
-| :--- | :--- |
-| **Technical leadership** | Align teams on the problem, establish sound engineering practices, mentor and review. |
-| **Solution architecture** | Design reliable distributed systems with clear service boundaries, integration contracts and security. |
-| **AI-driven development** | Use AI to accelerate discovery, development and review, while verifying results and respecting fundamentals. |
-| **Sustainable engineering** | Balance performance, resource efficiency, maintainability and long-term operational value. |
-| **Problem solving** | Work from evidence, understand constraints, test assumptions and choose the simplest reliable solution. |
-
-## Technology toolkit
-
-### Backend & Languages
-
-<p>
-  <img src="./assets/badges/java.svg" alt="Java" width="150">
-  <img src="./assets/badges/spring.svg" alt="Spring Boot" width="150">
-  <img src="./assets/badges/javascript.svg" alt="JavaScript" width="150">
-  <img src="./assets/badges/typescript.svg" alt="TypeScript" width="150">
-  <img src="./assets/badges/nodejs.svg" alt="Node.js" width="150">
-  <img src="./assets/badges/apachekafka.svg" alt="Kafka" width="150">
+### Programming languages
+<p align="center">
+  <img src="./assets/icons/java.svg" alt="Java" title="Java" width="48" height="48">
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48">
 </p>
 
 ### Frontend
-
-<p>
-  <img src="./assets/badges/react.svg" alt="React" width="150">
-  <img src="./assets/badges/angular.svg" alt="Angular" width="150">
-  <img src="./assets/badges/nextjs.svg" alt="Next.js" width="150">
-  <img src="./assets/badges/html5.svg" alt="HTML5" width="150">
-  <img src="./assets/badges/css3.svg" alt="CSS3" width="150">
-  <img src="./assets/badges/tailwindcss.svg" alt="Tailwind CSS" width="150">
-  <img src="./assets/badges/bootstrap.svg" alt="Bootstrap" width="150">
+<p align="center">
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="48" height="48">
+  <img src="./assets/icons/angular.svg" alt="Angular" title="Angular" width="48" height="48">
+  <img src="./assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="48" height="48">
+  <img src="./assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48">
+  <img src="./assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48">
+  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48">
+  <img src="./assets/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="48" height="48">
 </p>
 
-### Data & Databases
+### Backend & integration
+<p align="center">
+  <img src="./assets/icons/spring.svg" alt="Spring Boot" title="Spring Boot" width="48" height="48">
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="48" height="48">
+  <img src="./assets/icons/apachekafka.svg" alt="Apache Kafka" title="Apache Kafka" width="48" height="48">
+</p>
 
-<p>
-  <img src="./assets/badges/oracle.svg" alt="Oracle" width="150">
-  <img src="./assets/badges/mysql.svg" alt="MySQL" width="150">
-  <img src="./assets/badges/mongodb.svg" alt="MongoDB" width="150">
-  <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" width="150">
-  <img src="./assets/badges/redis.svg" alt="Redis" width="150">
+### Databases
+<p align="center">
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48">
+  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="48" height="48">
+  <img src="./assets/icons/oracle.svg" alt="Oracle" title="Oracle" width="48" height="48">
+  <img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="48" height="48">
+  <img src="./assets/icons/redis.svg" alt="Redis" title="Redis" width="48" height="48">
 </p>
 
 ### Cloud & DevOps
-
-<p>
-  <img src="./assets/badges/amazonwebservices.svg" alt="AWS" width="150">
-  <img src="./assets/badges/azure.svg" alt="Azure" width="150">
-  <img src="./assets/badges/docker.svg" alt="Docker" width="150">
-  <img src="./assets/badges/kubernetes.svg" alt="Kubernetes" width="150">
-  <img src="./assets/badges/helm.svg" alt="Helm" width="150">
-  <img src="./assets/badges/jenkins.svg" alt="Jenkins" width="150">
-  <img src="./assets/badges/githubactions.svg" alt="GitHub Actions" width="150">
-  <img src="./assets/badges/sonarqube.svg" alt="SonarQube" width="150">
+<p align="center">
+  <img src="./assets/icons/amazonwebservices.svg" alt="AWS" title="AWS" width="48" height="48">
+  <img src="./assets/icons/azure.svg" alt="Azure" title="Azure" width="48" height="48">
+  <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="48" height="48">
+  <img src="./assets/icons/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="48" height="48">
+  <img src="./assets/icons/helm.svg" alt="Helm" title="Helm" width="48" height="48">
+  <img src="./assets/icons/jenkins.svg" alt="Jenkins" title="Jenkins" width="48" height="48">
+  <img src="./assets/icons/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="48" height="48">
+  <img src="./assets/icons/sonarqube.svg" alt="SonarQube" title="SonarQube" width="48" height="48">
 </p>
 
-### Observability & Delivery
-
-<p>
-  <img src="./assets/badges/elasticsearch.svg" alt="Elasticsearch" width="150">
-  <img src="./assets/badges/logstash.svg" alt="Logstash" width="150">
-  <img src="./assets/badges/kibana.svg" alt="Kibana" width="150">
-  <img src="./assets/badges/prometheus.svg" alt="Prometheus" width="150">
-  <img src="./assets/badges/grafana.svg" alt="Grafana" width="150">
-  <img src="./assets/badges/jira.svg" alt="Jira" width="150">
-  <img src="./assets/badges/confluence.svg" alt="Confluence" width="150">
+### Observability & tools
+<p align="center">
+  <img src="./assets/icons/elasticsearch.svg" alt="Elasticsearch" title="Elasticsearch" width="48" height="48">
+  <img src="./assets/icons/logstash.svg" alt="Logstash" title="Logstash" width="48" height="48">
+  <img src="./assets/icons/kibana.svg" alt="Kibana" title="Kibana" width="48" height="48">
+  <img src="./assets/icons/prometheus.svg" alt="Prometheus" title="Prometheus" width="48" height="48">
+  <img src="./assets/icons/grafana.svg" alt="Grafana" title="Grafana" width="48" height="48">
+  <img src="./assets/icons/jira.svg" alt="Jira" title="Jira" width="48" height="48">
+  <img src="./assets/icons/confluence.svg" alt="Confluence" title="Confluence" width="48" height="48">
 </p>
 
-### Security, AI & architecture
+## 📊 GitHub Analytics
 
-**Keycloak · OAuth2 / SSO · H2 · LLM integration · RAG · Workflow automation · System design · Agile / Scrum**
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rootslk&amp;theme=nightowl" alt="GitHub stats" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootslk&amp;theme=nightowl" alt="Top languages by repository" width="48%">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&amp;theme=nightowl" alt="Top languages by commit" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&amp;theme=nightowl&amp;utcOffset=5.5" alt="Commits by hour in Sri Lanka time" width="48%">
+</p>
 
-## Selected public work
+## 📈 Contribution Activity
 
-Public demos and integration examples from my own GitHub repositories:
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rootslk&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="GitHub contribution streak" width="495">
+</p>
 
-| Repository | What it explores |
-| :--- | :--- |
-| [dis-demo-nextjs-starter-template](https://github.com/rootslk/dis-demo-nextjs-starter-template) | A Next.js digital birth register demonstration for Sri Lanka's integration sandbox. |
-| [dis-mock-opencrvs-core](https://github.com/rootslk/dis-mock-opencrvs-core) | Mock OpenCRVS core integration service. |
-| [dis-mock-opencrvs-country-config](https://github.com/rootslk/dis-mock-opencrvs-country-config) | Mock country configuration service for OpenCRVS. |
-| [dis-mock-mosip-integration](https://github.com/rootslk/dis-mock-mosip-integration) | MOSIP integration mock for sandbox demonstrations. |
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=rootslk&amp;theme=github-dark&amp;mode=dark" alt="GitHub activity heatmap" width="100%">
+</p>
 
-[Browse all my public repositories →](https://github.com/rootslk?tab=repositories)
+<p align="center"><sub>Cards reflect publicly available activity; the GitHub contribution calendar below may include additional private activity.</sub></p>
 
-## Exploring next
+## 🔗 Connect with Me
 
-I'm curious about future-ready systems, human-centred AI, IoT and robotics. I also love nature and believe technology should help preserve, not replace, what matters to us.
+<p align="center">
+  <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40"></a>
+  <a href="mailto:kumaranct88@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40"></a>
+  <a href="https://github.com/rootslk?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20all-5272BA?style=flat-square&amp;logo=github" alt="Projects"></a>
+  <a href="https://github.com/rootslk?tab=followers"><img src="https://img.shields.io/github/followers/rootslk?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=526cc3" alt="GitHub followers"></a>
+</p>
 
-<div align="center">
-
-<img src="./assets/contact/ai.svg" alt="AI-driven developer">
-<img src="./assets/contact/iot.svg" alt="IoT explorer">
-<img src="./assets/contact/robotics.svg" alt="Robotics enthusiast">
-<img src="./assets/contact/nature.svg" alt="Nature lover">
-
-</div>
-
-## GitHub activity
-
-The follower and star badges above are live public GitHub metrics. [Explore my contribution calendar and activity](https://github.com/rootslk?tab=overview#js-contribution-activity-description) below.
-
----
-
-<div align="center">
-
-<strong>AI-driven. Grounded in fundamentals. Built to last.</strong>
-
-<sub>Technology logos sourced from <a href="https://github.com/devicons/devicon">Devicon</a> (MIT). Company and product marks belong to their respective owners.</sub>
-
-</div>
+<p align="center"><sub>Inspired by the <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev template</a> by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · Technology icons from <a href="https://github.com/devicons/devicon">Devicon</a>.</sub></p>
