@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+<img src="https://komarev.com/ghpvc/?username=rootslk&amp;label=Profile+Views&amp;color=39ad26&amp;style=flat-square" alt="Profile views">
 <a href="https://github.com/rootslk?tab=followers"><img src="https://img.shields.io/github/followers/rootslk?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=2179bb" alt="Followers"></a>
 <a href="https://github.com/rootslk?tab=repositories"><img src="https://img.shields.io/github/stars/rootslk?style=flat-square&amp;label=Stars&amp;color=bd9428" alt="Repository stars"></a>
 </p>
@@ -43,131 +44,14 @@ focus:
 </table>
 <h2>Tech Stack</h2>
 <p align="center">
-<img src="./assets/profile/tech/java.svg" alt="Java" title="Java" width="43">
-<img src="./assets/profile/tech/go.svg" alt="Go" title="Go" width="43">
-<img src="./assets/profile/tech/python.svg" alt="Python" title="Python" width="43">
-<img src="./assets/profile/tech/javascript.svg" alt="JavaScript" title="JavaScript" width="43">
-<img src="./assets/profile/tech/typescript.svg" alt="TypeScript" title="TypeScript" width="43">
-<img src="./assets/profile/tech/sql.svg" alt="SQL" title="SQL" width="43">
-<img src="./assets/profile/tech/bash.svg" alt="Bash" title="Bash" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/react.svg" alt="React" title="React" width="43">
-<img src="./assets/profile/tech/angular.svg" alt="Angular" title="Angular" width="43">
-<img src="./assets/profile/tech/next-js.svg" alt="Next.js" title="Next.js" width="43">
-<img src="./assets/profile/tech/html5.svg" alt="HTML5" title="HTML5" width="43">
-<img src="./assets/profile/tech/css3.svg" alt="CSS3" title="CSS3" width="43">
-<img src="./assets/profile/tech/tailwind-css.svg" alt="Tailwind CSS" title="Tailwind CSS" width="43">
-<img src="./assets/profile/tech/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/spring-boot.svg" alt="Spring Boot" title="Spring Boot" width="43">
-<img src="./assets/profile/tech/spring-security.svg" alt="Spring Security" title="Spring Security" width="43">
-<img src="./assets/profile/tech/hibernate.svg" alt="Hibernate" title="Hibernate" width="43">
-<img src="./assets/profile/tech/node-js.svg" alt="Node.js" title="Node.js" width="43">
-<img src="./assets/profile/tech/maven.svg" alt="Maven" title="Maven" width="43">
-<img src="./assets/profile/tech/gradle.svg" alt="Gradle" title="Gradle" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/apache-kafka.svg" alt="Apache Kafka" title="Apache Kafka" width="43">
-<img src="./assets/profile/tech/rabbitmq.svg" alt="RabbitMQ" title="RabbitMQ" width="43">
-<img src="./assets/profile/tech/nginx.svg" alt="NGINX" title="NGINX" width="43">
-<img src="./assets/profile/tech/apache-apisix.svg" alt="Apache APISIX" title="Apache APISIX" width="43">
-<img src="./assets/profile/tech/istio.svg" alt="Istio" title="Istio" width="43">
-<img src="./assets/profile/tech/flowable.svg" alt="Flowable" title="Flowable" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/keycloak.svg" alt="Keycloak" title="Keycloak" width="43">
-<img src="./assets/profile/tech/fusionauth.svg" alt="FusionAuth" title="FusionAuth" width="43">
-<img src="./assets/profile/tech/oauth.svg" alt="OAuth" title="OAuth" width="43">
-<img src="./assets/profile/tech/openid.svg" alt="OpenID" title="OpenID" width="43">
-<img src="./assets/profile/tech/jwt.svg" alt="JWT" title="JWT" width="43">
-<img src="./assets/profile/tech/ldap.svg" alt="LDAP" title="LDAP" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="43">
-<img src="./assets/profile/tech/mysql.svg" alt="MySQL" title="MySQL" width="43">
-<img src="./assets/profile/tech/oracle.svg" alt="Oracle" title="Oracle" width="43">
-<img src="./assets/profile/tech/mongodb.svg" alt="MongoDB" title="MongoDB" width="43">
-<img src="./assets/profile/tech/redis.svg" alt="Redis" title="Redis" width="43">
-<img src="./assets/profile/tech/sqlite.svg" alt="SQLite" title="SQLite" width="43">
-<img src="./assets/profile/tech/citus.svg" alt="Citus" title="Citus" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/flyway.svg" alt="Flyway" title="Flyway" width="43">
-<img src="./assets/profile/tech/goose.svg" alt="Goose" title="Goose" width="43">
-<img src="./assets/profile/tech/dbeaver.svg" alt="DBeaver" title="DBeaver" width="43">
-<img src="./assets/profile/tech/pgadmin.svg" alt="pgAdmin" title="pgAdmin" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/aws.svg" alt="AWS" title="AWS" width="43">
-<img src="./assets/profile/tech/azure.svg" alt="Azure" title="Azure" width="43">
-<img src="./assets/profile/tech/amazon-rds.svg" alt="Amazon RDS" title="Amazon RDS" width="43">
-<img src="./assets/profile/tech/amazon-aurora.svg" alt="Amazon Aurora" title="Amazon Aurora" width="43">
-<img src="./assets/profile/tech/vercel.svg" alt="Vercel" title="Vercel" width="43">
-<img src="./assets/profile/tech/coolify.svg" alt="Coolify" title="Coolify" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/docker.svg" alt="Docker" title="Docker" width="43">
-<img src="./assets/profile/tech/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="43">
-<img src="./assets/profile/tech/openshift.svg" alt="OpenShift" title="OpenShift" width="43">
-<img src="./assets/profile/tech/helm.svg" alt="Helm" title="Helm" width="43">
-<img src="./assets/profile/tech/jenkins.svg" alt="Jenkins" title="Jenkins" width="43">
-<img src="./assets/profile/tech/github-actions.svg" alt="GitHub Actions" title="GitHub Actions" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/git.svg" alt="Git" title="Git" width="43">
-<img src="./assets/profile/tech/github.svg" alt="GitHub" title="GitHub" width="43">
-<img src="./assets/profile/tech/gitlab.svg" alt="GitLab" title="GitLab" width="43">
-<img src="./assets/profile/tech/bitbucket.svg" alt="Bitbucket" title="Bitbucket" width="43">
-<img src="./assets/profile/tech/linux.svg" alt="Linux" title="Linux" width="43">
-<img src="./assets/profile/tech/ubuntu.svg" alt="Ubuntu" title="Ubuntu" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/swagger.svg" alt="Swagger" title="Swagger" width="43">
-<img src="./assets/profile/tech/postman.svg" alt="Postman" title="Postman" width="43">
-<img src="./assets/profile/tech/playwright.svg" alt="Playwright" title="Playwright" width="43">
-<img src="./assets/profile/tech/sonarqube.svg" alt="SonarQube" title="SonarQube" width="43">
-<img src="./assets/profile/tech/veracode.svg" alt="Veracode" title="Veracode" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/elasticsearch.svg" alt="Elasticsearch" title="Elasticsearch" width="43">
-<img src="./assets/profile/tech/logstash.svg" alt="Logstash" title="Logstash" width="43">
-<img src="./assets/profile/tech/kibana.svg" alt="Kibana" title="Kibana" width="43">
-<img src="./assets/profile/tech/prometheus.svg" alt="Prometheus" title="Prometheus" width="43">
-<img src="./assets/profile/tech/grafana.svg" alt="Grafana" title="Grafana" width="43">
-<img src="./assets/profile/tech/fluentd.svg" alt="Fluentd" title="Fluentd" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="43">
-<img src="./assets/profile/tech/claude.svg" alt="Claude" title="Claude" width="43">
-<img src="./assets/profile/tech/gemini.svg" alt="Gemini" title="Gemini" width="43">
-<img src="./assets/profile/tech/deepseek.svg" alt="DeepSeek" title="DeepSeek" width="43">
-<img src="./assets/profile/tech/kimi.svg" alt="Kimi" title="Kimi" width="43">
-<img src="./assets/profile/tech/grok-build.svg" alt="Grok Build" title="Grok Build" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/cursor.svg" alt="Cursor" title="Cursor" width="43">
-<img src="./assets/profile/tech/codex.svg" alt="Codex" title="Codex" width="43">
-<img src="./assets/profile/tech/openmanus.svg" alt="OpenManus" title="OpenManus" width="43">
-<img src="./assets/profile/tech/langchain.svg" alt="LangChain" title="LangChain" width="43">
-<img src="./assets/profile/tech/langgraph.svg" alt="LangGraph" title="LangGraph" width="43">
-<img src="./assets/profile/tech/n8n.svg" alt="n8n" title="n8n" width="43">
-<img src="./assets/profile/tech/mcp.svg" alt="MCP" title="MCP" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/figma.svg" alt="Figma" title="Figma" width="43">
-<img src="./assets/profile/tech/eraser.svg" alt="Eraser" title="Eraser" width="43">
-<img src="./assets/profile/tech/mermaid.svg" alt="Mermaid" title="Mermaid" width="43">
-<img src="./assets/profile/tech/jira.svg" alt="Jira" title="Jira" width="43">
-<img src="./assets/profile/tech/confluence.svg" alt="Confluence" title="Confluence" width="43">
-<img src="./assets/profile/tech/clickup.svg" alt="ClickUp" title="ClickUp" width="43">
-</p>
-<p align="center">
-<img src="./assets/profile/tech/esp32.svg" alt="ESP32" title="ESP32" width="43">
-<img src="./assets/profile/tech/arduino.svg" alt="Arduino" title="Arduino" width="43">
-<img src="./assets/profile/tech/nfc.svg" alt="NFC" title="NFC" width="43">
-<img src="./assets/profile/tech/gps.svg" alt="GPS" title="GPS" width="43">
+<img src="./assets/profile/tech-rows/row-01.svg" alt="Java, Go, Python, JavaScript, TypeScript, SQL, Bash, React, Angular, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-02.svg" alt="Spring Boot, Spring Security, Hibernate, Node.js, Maven, Gradle, Apache Kafka, RabbitMQ, NGINX, Apache APISIX, Istio, Flowable" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-03.svg" alt="Keycloak, FusionAuth, OAuth, OpenID, JWT, LDAP, PostgreSQL, MySQL, Oracle, MongoDB, Redis, SQLite, Citus" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-04.svg" alt="Flyway, Goose, DBeaver, pgAdmin, AWS, Azure, Amazon RDS, Amazon Aurora, Vercel, Coolify" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-05.svg" alt="Docker, Kubernetes, OpenShift, Helm, Jenkins, GitHub Actions, Git, GitHub, GitLab, Bitbucket, Linux, Ubuntu" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-06.svg" alt="Swagger, Postman, Playwright, SonarQube, Veracode, Elasticsearch, Logstash, Kibana, Prometheus, Grafana, Fluentd" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-07.svg" alt="ChatGPT, Claude, Gemini, DeepSeek, Kimi, Grok Build, Cursor, Codex, OpenManus, LangChain, LangGraph, n8n, MCP" width="100%"><br>
+<img src="./assets/profile/tech-rows/row-08.svg" alt="Figma, Eraser, Mermaid, Jira, Confluence, ClickUp, ESP32, Arduino, NFC, GPS" width="100%">
 </p>
 <h2>📊 GitHub Analytics</h2>
 <p align="center">
