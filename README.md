@@ -90,6 +90,6 @@ focus:
 ---
 
 <p align="center">
-<img src="https://github.com/rootslk/rootslk/blob/main/assets/sustainable-cartoon-bottom.gif?raw=true" alt="2D cartoon: Nature energy to laptop to sustainable wave" width="400">
+<img src="./assets/profile/aurora-wave-footer.gif" alt="Animated green, blue and purple aurora wave" width="100%">
 <br><sub>🌿 Nature → Process → Sustainable Impact</sub>
 </p>
