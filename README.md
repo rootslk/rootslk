@@ -202,3 +202,10 @@ focus:
 <p align="center"><sub>Technology icons: Devicon, Simple Icons, Lobe Icons and official project artwork. See <a href="./assets/profile/ICON-CREDITS.md">asset credits</a>. Layout adapted from your GitSkins creative-dev template. All projects and metrics refer to RootSLK.</sub></p>
 
 <p align="center"><img src="./assets/profile/footer.gif" alt="Sri Lankan hills and nature footer" width="100%"></p>
+
+---
+
+<p align="center">
+<img src="https://github.com/rootslk/rootslk/blob/main/assets/sustainable-wave-bottom.gif?raw=true" alt="Sustainable energy: from nature to technology to the world" width="500">
+<br><sub>🌿 Nature → Process → Sustainable Impact</sub>
+</p>
