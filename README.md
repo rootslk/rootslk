@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/rootslk/rootslk/blob/main/assets/banner-with-text.gif?raw=true" alt="Hey, I'm Tharanga Kumara - working under the tree" width="100%">
+<img src="./assets/github-banner-final.gif" alt="Hey, I'm Tharanga Kumara - working under the tree" width="100%">
 
 **Technical Team Lead · Solution Architect · AI-Driven Engineer**
 
