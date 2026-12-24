@@ -1,11 +1,6 @@
 <div align="center">
 
-```text
-$ whoami
-Hey, I'm Tharanga Kumara 👋
-```
-
-<img src="./assets/github-profile-optimized.gif" alt="Tharanga Kumara working under a tree in the Sri Lankan hills" width="100%">
+<img src="https://github.com/rootslk/rootslk/blob/main/assets/banner-with-text.gif?raw=true" alt="Hey, I'm Tharanga Kumara - working under the tree" width="100%">
 
 **Technical Team Lead · Solution Architect · AI-Driven Engineer**
 
