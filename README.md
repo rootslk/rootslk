@@ -1,6 +1,14 @@
-<p align="center"><img src="./assets/github-profile-optimized.gif" alt="Tharanga Kumara working under a tree in the Sri Lankan hills" width="100%"></p>
+<div align="center">
 
-<p align="center"><strong>Technical Team Lead · Solution Architect · AI-Driven Engineer</strong><br><em>🌱 Rooted in Sri Lanka. Built for the world.</em></p>
+# Hey, I'm Tharanga Kumara
+
+<img src="./assets/github-profile-optimized.gif" alt="Tharanga Kumara working under a tree in the Sri Lankan hills" width="100%">
+
+**Technical Team Lead · Solution Architect · AI-Driven Engineer**
+
+*🌱 Rooted in Sri Lanka. Built for the world.*
+
+</div>
 
 <p align="center">
   <a href="https://itsrootslk.com"><img src="./assets/profile/badges/website.svg" alt="ITSROOTSLK.COM" height="28"></a>
