@@ -171,20 +171,20 @@ focus:
 </p>
 <h2>📊 GitHub Analytics</h2>
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rootslk&amp;theme=tokyonight" alt="Public GitHub stats" width="48%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootslk&amp;theme=tokyonight" alt="Top languages by repository" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Public GitHub stats" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Top languages by repository" width="48%">
 </p>
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&amp;theme=tokyonight" alt="Top languages by commit" width="48%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&amp;theme=tokyonight&amp;utcOffset=5.5" alt="Commits by hour in Sri Lanka time" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Top languages by commit" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5&amp;utcOffset=5.5" alt="Commits by hour in Sri Lanka time" width="48%">
 </p>
 
 <h2>Contribution Activity</h2>
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=rootslk&amp;theme=tokyonight&amp;hide_border=true&amp;cache_seconds=86400" alt="Contribution streak" width="495">
+<img src="https://streak-stats.demolab.com/?user=rootslk&amp;theme=default&amp;hide_border=false&amp;background=F8FCFF&amp;border=D2E5EC&amp;stroke=CBDFEA&amp;ring=265583&amp;fire=265583&amp;currStreakNum=7553B5&amp;sideNums=265583&amp;currStreakLabel=7553B5&amp;sideLabels=265583&amp;dates=116963&amp;cache_seconds=86400" alt="Contribution streak" width="495">
 </p>
 <p align="center">
-<img src="https://www.gitskins.com/api/section/heatmap?username=rootslk&amp;theme=github-dark&amp;mode=dark" alt="Public contribution heatmap" width="100%">
+<img src="https://www.gitskins.com/api/section/heatmap?username=rootslk&amp;theme=github-light&amp;mode=light" alt="Public contribution heatmap" width="100%">
 </p>
 <p align="center"><sub>Cards reflect public activity. GitHub’s native calendar may include additional private activity.</sub></p>
 
