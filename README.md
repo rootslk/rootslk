@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile-optimized.gif" alt="Tharanga Kumara working under the tree - animated" width="100%">
+  <img src="https://raw.githubusercontent.com/rootslk/rootslk/main/assets/github-profile-optimized.gif" alt="Tharanga Kumara working under the tree - animated" width="100%">
 </p>
 
 ## 📌 About Me
