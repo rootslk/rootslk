@@ -1,6 +1,9 @@
 <div align="center">
 
-# Hey, I'm Tharanga Kumara
+```text
+$ whoami
+Hey, I'm Tharanga Kumara 👋
+```
 
 <img src="./assets/github-profile-optimized.gif" alt="Tharanga Kumara working under a tree in the Sri Lankan hills" width="100%">
 
