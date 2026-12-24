@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://itsrootslk.com"><img src="./assets/profile/badges/website.svg" alt="ITSROOTSLK.COM" height="28"></a>
-  <a href="mailto:kumaranct88@gmail.com"><img src="./assets/profile/badges/email-tharanga.svg" alt="Email Tharanga" height="28"></a>
-  <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="./assets/profile/badges/linkedin.svg" alt="LinkedIn" height="28"></a><br>
-  <a href="https://github.com/rootslk?tab=repositories"><img src="./assets/profile/badges/projects.svg" alt="Projects" height="28"></a>
+  <a href="mailto:kumaranct88@gmail.com"><img src="./assets/profile/badges/email-tharanga-aligned.svg" alt="Email Tharanga" height="28"></a>
+  <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="./assets/profile/badges/linkedin-aligned.svg" alt="LinkedIn" height="28"></a><br>
+  <a href="https://github.com/rootslk?tab=repositories"><img src="./assets/profile/badges/projects-aligned.svg" alt="Projects" height="28"></a>
 </p>
 
 <p align="center">
