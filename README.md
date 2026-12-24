@@ -3,11 +3,11 @@
 <p align="center"><strong>Technical Team Lead · Solution Architect · AI-Driven Engineer</strong><br><em>🌱 Rooted in Sri Lanka. Built for the world.</em></p>
 
 <p align="center">
-<img src="./assets/profile/badges/portfolio-coming-soon.svg" alt="Portfolio coming soon">
-<a href="mailto:kumaranct88@gmail.com"><img src="./assets/profile/badges/email-tharanga.svg" alt="Email Tharanga"></a>
-<a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="./assets/profile/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://itsrootslk.com"><img src="./assets/profile/badges/website.svg" alt="ITSROOTSLK.COM" height="28"></a>
+  <a href="mailto:kumaranct88@gmail.com"><img src="./assets/profile/badges/email-tharanga.svg" alt="Email Tharanga" height="28"></a>
+  <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1"><img src="./assets/profile/badges/linkedin.svg" alt="LinkedIn" height="28"></a><br>
+  <a href="https://github.com/rootslk?tab=repositories"><img src="./assets/profile/badges/projects.svg" alt="Projects" height="28"></a>
 </p>
-<p align="center"><a href="https://github.com/rootslk?tab=repositories"><img src="./assets/profile/badges/projects.svg" alt="Projects"></a></p>
 
 <p align="center">
 <a href="https://github.com/rootslk?tab=followers"><img src="https://img.shields.io/github/followers/rootslk?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=2179bb" alt="Followers"></a>
@@ -198,7 +198,7 @@ focus:
 <h2>Open to</h2>
 <table><tbody><tr><td><strong>Consulting</strong></td><td>Solution architecture and sustainable engineering</td></tr><tr><td><strong>Collaboration</strong></td><td>AI-driven development, developer tools and open-source ideas</td></tr><tr><td><strong>Speaking</strong></td><td>Architecture, engineering fundamentals and responsible AI</td></tr><tr><td><strong>Mentoring</strong></td><td>Supporting developers and growing technical teams</td></tr></tbody></table>
 
-<p>📫 <strong>Reach me:</strong> <a href="mailto:kumaranct88@gmail.com">kumaranct88@gmail.com</a> · <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1">LinkedIn</a> · <a href="https://github.com/rootslk?tab=repositories">GitHub</a></p>
+<p>📫 <strong>Reach me:</strong> <a href="mailto:kumaranct88@gmail.com">kumaranct88@gmail.com</a> · <a href="https://www.linkedin.com/in/tharanga-kumara-3218b7a1">LinkedIn</a> · <a href="https://itsrootslk.com">itsrootslk.com</a> · <a href="https://github.com/rootslk?tab=repositories">GitHub</a></p>
 <p align="center"><sub>Technology icons: Devicon, Simple Icons, Lobe Icons and official project artwork. See <a href="./assets/profile/ICON-CREDITS.md">asset credits</a>. Layout adapted from your GitSkins creative-dev template. All projects and metrics refer to RootSLK.</sub></p>
 
 <p align="center"><img src="./assets/profile/footer.gif" alt="Sri Lankan hills and nature footer" width="100%"></p>
