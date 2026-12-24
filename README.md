@@ -90,6 +90,6 @@ focus:
 ---
 
 <p align="center">
-<img src="https://github.com/rootslk/rootslk/blob/main/assets/sustainable-wave-bottom.gif?raw=true" alt="Sustainable energy: from nature to technology to the world" width="500">
+<img src="https://github.com/rootslk/rootslk/blob/main/assets/sustainable-cartoon-bottom.gif?raw=true" alt="2D cartoon: Nature energy to laptop to sustainable wave" width="400">
 <br><sub>🌿 Nature → Process → Sustainable Impact</sub>
 </p>
