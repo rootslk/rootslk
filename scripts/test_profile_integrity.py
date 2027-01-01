@@ -36,6 +36,24 @@ class IntegrityTests(unittest.TestCase):
         for src in re.findall(r'<img\b[^>]*>', readme):
             self.assertRegex(src, r'alt="[^"]+"')
 
+    def test_original_analytics_cards_preserved(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        cards = (
+            "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rootslk&",
+            "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootslk&",
+            "https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&",
+            "https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&",
+            "https://streak-stats.demolab.com/?user=rootslk&",
+            "https://ghchart.rshah.org/246ca7/rootslk",
+        )
+        decoded = html.unescape(readme)
+        for card in cards:
+            self.assertEqual(decoded.count('src="' + card), 1, card)
+        self.assertIn("utcOffset=5.5", decoded)
+        self.assertIn("Automatically Refreshed GitHub Activity", readme)
+        self.assertIn("dashboard-light.svg", readme)
+        self.assertIn("dashboard-dark.svg", readme)
+
     def test_skill_and_reference_links(self):
         root = ROOT / ".agents" / "skills" / "gh-profile"
         skill = (root / "SKILL.md").read_text(encoding="utf-8")
