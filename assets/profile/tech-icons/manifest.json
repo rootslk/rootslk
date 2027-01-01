@@ -1,0 +1,655 @@
+{
+  "count": 95,
+  "rows": [
+    {
+      "row": 1,
+      "source": "row-01.svg",
+      "groups": [
+        [
+          {
+            "label": "Java",
+            "file": "java.svg",
+            "symbolic": false,
+            "source_x": 0
+          },
+          {
+            "label": "Go",
+            "file": "go.svg",
+            "symbolic": false,
+            "source_x": 48
+          },
+          {
+            "label": "Python",
+            "file": "python.svg",
+            "symbolic": false,
+            "source_x": 96
+          },
+          {
+            "label": "JavaScript",
+            "file": "javascript.svg",
+            "symbolic": false,
+            "source_x": 144
+          },
+          {
+            "label": "TypeScript",
+            "file": "typescript.svg",
+            "symbolic": false,
+            "source_x": 192
+          },
+          {
+            "label": "SQL",
+            "file": "sql.svg",
+            "symbolic": true,
+            "source_x": 240
+          },
+          {
+            "label": "Bash",
+            "file": "bash.svg",
+            "symbolic": false,
+            "source_x": 288
+          }
+        ],
+        [
+          {
+            "label": "React",
+            "file": "react.svg",
+            "symbolic": false,
+            "source_x": 489
+          },
+          {
+            "label": "Angular",
+            "file": "angular.svg",
+            "symbolic": false,
+            "source_x": 537
+          },
+          {
+            "label": "Next.js",
+            "file": "nextjs.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "HTML5",
+            "file": "html5.svg",
+            "symbolic": false,
+            "source_x": 633
+          },
+          {
+            "label": "CSS3",
+            "file": "css3.svg",
+            "symbolic": false,
+            "source_x": 681
+          },
+          {
+            "label": "Tailwind CSS",
+            "file": "tailwindcss.svg",
+            "symbolic": false,
+            "source_x": 729
+          },
+          {
+            "label": "Bootstrap",
+            "file": "bootstrap.svg",
+            "symbolic": false,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 2,
+      "source": "row-02.svg",
+      "groups": [
+        [
+          {
+            "label": "Spring Boot",
+            "file": "spring-boot.svg",
+            "symbolic": false,
+            "source_x": 0
+          },
+          {
+            "label": "Spring Security",
+            "file": "spring-security.svg",
+            "symbolic": true,
+            "source_x": 48
+          },
+          {
+            "label": "Hibernate",
+            "file": "hibernate.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "Node.js",
+            "file": "nodejs.svg",
+            "symbolic": false,
+            "source_x": 144
+          },
+          {
+            "label": "Maven",
+            "file": "maven.svg",
+            "symbolic": true,
+            "source_x": 192
+          },
+          {
+            "label": "Gradle",
+            "file": "gradle.svg",
+            "symbolic": true,
+            "source_x": 240
+          }
+        ],
+        [
+          {
+            "label": "Apache Kafka",
+            "file": "apache-kafka.svg",
+            "symbolic": false,
+            "source_x": 537
+          },
+          {
+            "label": "RabbitMQ",
+            "file": "rabbitmq.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "NGINX",
+            "file": "nginx.svg",
+            "symbolic": false,
+            "source_x": 633
+          },
+          {
+            "label": "Apache APISIX",
+            "file": "apache-apisix.svg",
+            "symbolic": false,
+            "source_x": 681
+          },
+          {
+            "label": "Istio",
+            "file": "istio.svg",
+            "symbolic": false,
+            "source_x": 729
+          },
+          {
+            "label": "Flowable",
+            "file": "flowable.svg",
+            "symbolic": true,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 3,
+      "source": "row-03.svg",
+      "groups": [
+        [
+          {
+            "label": "Keycloak",
+            "file": "keycloak.svg",
+            "symbolic": false,
+            "source_x": 0
+          },
+          {
+            "label": "FusionAuth",
+            "file": "fusionauth.svg",
+            "symbolic": true,
+            "source_x": 48
+          },
+          {
+            "label": "OAuth",
+            "file": "oauth.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "OpenID",
+            "file": "openid.svg",
+            "symbolic": true,
+            "source_x": 144
+          },
+          {
+            "label": "JWT",
+            "file": "jwt.svg",
+            "symbolic": true,
+            "source_x": 192
+          },
+          {
+            "label": "LDAP",
+            "file": "ldap.svg",
+            "symbolic": true,
+            "source_x": 240
+          }
+        ],
+        [
+          {
+            "label": "PostgreSQL",
+            "file": "postgresql.svg",
+            "symbolic": false,
+            "source_x": 489
+          },
+          {
+            "label": "MySQL",
+            "file": "mysql.svg",
+            "symbolic": false,
+            "source_x": 537
+          },
+          {
+            "label": "Oracle",
+            "file": "oracle.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "MongoDB",
+            "file": "mongodb.svg",
+            "symbolic": false,
+            "source_x": 633
+          },
+          {
+            "label": "Redis",
+            "file": "redis.svg",
+            "symbolic": false,
+            "source_x": 681
+          },
+          {
+            "label": "SQLite",
+            "file": "sqlite.svg",
+            "symbolic": true,
+            "source_x": 729
+          },
+          {
+            "label": "Citus",
+            "file": "citus.svg",
+            "symbolic": true,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 4,
+      "source": "row-04.svg",
+      "groups": [
+        [
+          {
+            "label": "Flyway",
+            "file": "flyway.svg",
+            "symbolic": false,
+            "source_x": 0
+          },
+          {
+            "label": "Goose",
+            "file": "goose.svg",
+            "symbolic": true,
+            "source_x": 48
+          },
+          {
+            "label": "DBeaver",
+            "file": "dbeaver.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "pgAdmin",
+            "file": "pgadmin.svg",
+            "symbolic": true,
+            "source_x": 144
+          }
+        ],
+        [
+          {
+            "label": "AWS",
+            "file": "aws.svg",
+            "symbolic": false,
+            "source_x": 537
+          },
+          {
+            "label": "Azure",
+            "file": "azure.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "Amazon RDS",
+            "file": "amazon-rds.svg",
+            "symbolic": true,
+            "source_x": 633
+          },
+          {
+            "label": "Amazon Aurora",
+            "file": "amazon-aurora.svg",
+            "symbolic": true,
+            "source_x": 681
+          },
+          {
+            "label": "Vercel",
+            "file": "vercel.svg",
+            "symbolic": false,
+            "source_x": 729
+          },
+          {
+            "label": "Coolify",
+            "file": "coolify.svg",
+            "symbolic": false,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 5,
+      "source": "row-05.svg",
+      "groups": [
+        [
+          {
+            "label": "Docker",
+            "file": "docker.svg",
+            "symbolic": false,
+            "source_x": 0
+          },
+          {
+            "label": "Kubernetes",
+            "file": "kubernetes.svg",
+            "symbolic": false,
+            "source_x": 48
+          },
+          {
+            "label": "OpenShift",
+            "file": "openshift.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "Helm",
+            "file": "helm.svg",
+            "symbolic": false,
+            "source_x": 144
+          },
+          {
+            "label": "Jenkins",
+            "file": "jenkins.svg",
+            "symbolic": false,
+            "source_x": 192
+          },
+          {
+            "label": "GitHub Actions",
+            "file": "github-actions.svg",
+            "symbolic": false,
+            "source_x": 240
+          }
+        ],
+        [
+          {
+            "label": "Git",
+            "file": "git.svg",
+            "symbolic": false,
+            "source_x": 537
+          },
+          {
+            "label": "GitHub",
+            "file": "github.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "GitLab",
+            "file": "gitlab.svg",
+            "symbolic": false,
+            "source_x": 633
+          },
+          {
+            "label": "Bitbucket",
+            "file": "bitbucket.svg",
+            "symbolic": false,
+            "source_x": 681
+          },
+          {
+            "label": "Linux",
+            "file": "linux.svg",
+            "symbolic": false,
+            "source_x": 729
+          },
+          {
+            "label": "Ubuntu",
+            "file": "ubuntu.svg",
+            "symbolic": false,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 6,
+      "source": "row-06.svg",
+      "groups": [
+        [
+          {
+            "label": "Swagger",
+            "file": "swagger.svg",
+            "symbolic": true,
+            "source_x": 0
+          },
+          {
+            "label": "Postman",
+            "file": "postman.svg",
+            "symbolic": true,
+            "source_x": 48
+          },
+          {
+            "label": "Playwright",
+            "file": "playwright.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "SonarQube",
+            "file": "sonarqube.svg",
+            "symbolic": false,
+            "source_x": 144
+          },
+          {
+            "label": "Veracode",
+            "file": "veracode.svg",
+            "symbolic": false,
+            "source_x": 192
+          }
+        ],
+        [
+          {
+            "label": "Elasticsearch",
+            "file": "elasticsearch.svg",
+            "symbolic": false,
+            "source_x": 537
+          },
+          {
+            "label": "Logstash",
+            "file": "logstash.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "Kibana",
+            "file": "kibana.svg",
+            "symbolic": false,
+            "source_x": 633
+          },
+          {
+            "label": "Prometheus",
+            "file": "prometheus.svg",
+            "symbolic": false,
+            "source_x": 681
+          },
+          {
+            "label": "Grafana",
+            "file": "grafana.svg",
+            "symbolic": false,
+            "source_x": 729
+          },
+          {
+            "label": "Fluentd",
+            "file": "fluentd.svg",
+            "symbolic": false,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 7,
+      "source": "row-07.svg",
+      "groups": [
+        [
+          {
+            "label": "ChatGPT",
+            "file": "chatgpt.svg",
+            "symbolic": false,
+            "source_x": 0
+          },
+          {
+            "label": "Claude",
+            "file": "claude.svg",
+            "symbolic": false,
+            "source_x": 48
+          },
+          {
+            "label": "Gemini",
+            "file": "gemini.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "DeepSeek",
+            "file": "deepseek.svg",
+            "symbolic": false,
+            "source_x": 144
+          },
+          {
+            "label": "Kimi",
+            "file": "kimi.svg",
+            "symbolic": false,
+            "source_x": 192
+          },
+          {
+            "label": "Grok Build",
+            "file": "grok-build.svg",
+            "symbolic": false,
+            "source_x": 240
+          }
+        ],
+        [
+          {
+            "label": "Cursor",
+            "file": "cursor.svg",
+            "symbolic": true,
+            "source_x": 489
+          },
+          {
+            "label": "Codex",
+            "file": "codex.svg",
+            "symbolic": true,
+            "source_x": 537
+          },
+          {
+            "label": "OpenManus",
+            "file": "openmanus.svg",
+            "symbolic": false,
+            "source_x": 585
+          },
+          {
+            "label": "LangChain",
+            "file": "langchain.svg",
+            "symbolic": false,
+            "source_x": 633
+          },
+          {
+            "label": "LangGraph",
+            "file": "langgraph.svg",
+            "symbolic": false,
+            "source_x": 681
+          },
+          {
+            "label": "n8n",
+            "file": "n8n.svg",
+            "symbolic": false,
+            "source_x": 729
+          },
+          {
+            "label": "MCP",
+            "file": "mcp.svg",
+            "symbolic": true,
+            "source_x": 777
+          }
+        ]
+      ]
+    },
+    {
+      "row": 8,
+      "source": "row-08.svg",
+      "groups": [
+        [
+          {
+            "label": "Figma",
+            "file": "figma.svg",
+            "symbolic": true,
+            "source_x": 0
+          },
+          {
+            "label": "Eraser",
+            "file": "eraser.svg",
+            "symbolic": true,
+            "source_x": 48
+          },
+          {
+            "label": "Mermaid",
+            "file": "mermaid.svg",
+            "symbolic": true,
+            "source_x": 96
+          },
+          {
+            "label": "Jira",
+            "file": "jira.svg",
+            "symbolic": false,
+            "source_x": 144
+          },
+          {
+            "label": "Confluence",
+            "file": "confluence.svg",
+            "symbolic": false,
+            "source_x": 192
+          },
+          {
+            "label": "ClickUp",
+            "file": "clickup.svg",
+            "symbolic": false,
+            "source_x": 240
+          }
+        ],
+        [
+          {
+            "label": "ESP32",
+            "file": "esp32.svg",
+            "symbolic": true,
+            "source_x": 633
+          },
+          {
+            "label": "Arduino",
+            "file": "arduino.svg",
+            "symbolic": true,
+            "source_x": 681
+          },
+          {
+            "label": "NFC",
+            "file": "nfc.svg",
+            "symbolic": true,
+            "source_x": 729
+          },
+          {
+            "label": "GPS",
+            "file": "gps.svg",
+            "symbolic": true,
+            "source_x": 777
+          }
+        ]
+      ]
+    }
+  ]
+}
