@@ -136,16 +136,26 @@ def build():
     return files,rows
 
 def markup(rows):
-    out=[START,'<table width="100%">','<tbody>']
+    # GitHub's markup sanitizer does not reliably preserve custom flex/grid CSS.
+    # Native inline images plus breakable inter-group spacing preserve the
+    # original desktop grouping without a table's borders or horizontal overflow.
+    out=[START]
+    def images(group):
+        return " ".join(f'<img src="./assets/profile/tech-icons/{i["file"]}" width="43" height="43" alt="{html.escape(i["label"],quote=True)}" title="{html.escape(i["label"],quote=True)}">' for i in group)
     for row in rows:
-        out.append("<tr>")
-        for align,group in zip(("left","right"),row["groups"]):
-            out.append(f'<td align="{align}" width="50%">')
-            out.append(" ".join(f'<img src="./assets/profile/tech-icons/{i["file"]}" width="43" height="43" alt="{html.escape(i["label"],quote=True)}" title="{html.escape(i["label"],quote=True)}">' for i in group))
-            out.append("</td>")
-        out.append("</tr>")
-    out.extend(["</tbody>","</table>",END])
+        left,right=row["groups"]
+        gap=right[0]["source_x"]-(left[-1]["source_x"]+43)
+        # A normal space after each NBSP is an intentional wrapping opportunity.
+        # Approximate the source placement at GitHub's default 16px text size.
+        if not 5 < gap < 400:
+            raise ValueError("Unexpected inter-group gap")
+        spacing="&nbsp; " * max(1,round(gap/9))
+        out.append('<p align="center">')
+        out.append(images(left)+" "+spacing+images(right))
+        out.append("</p>")
+    out.append(END)
     return "\n".join(out)
+
 
 def intended_readme(text,rows):
     expected=markup(rows)

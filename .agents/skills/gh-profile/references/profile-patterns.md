@@ -19,7 +19,7 @@ The eight approved composite rows are immutable extraction sources. `assets/prof
 
 - `python -B scripts/extract_tech_icons.py` verifies that all files and the README marker match the approved source. It is read-only.
 - `python -B scripts/extract_tech_icons.py --write` is the explicit regeneration entry point after reviewing an approved source-row change.
-- Use the 2-column, logo-only README layout and individual alt/title, with 43×43 display size. Narrow viewports may wrap each group; preserve order and avoid using one large image. A user can use each asset independently elsewhere.
+- Use the eight-row, logo-only README layout with two inline groups and breakable spacing and individual alt/title, with 43×43 display size. Narrow viewports wrap individual icons without a fixed-width table; preserve group order, verify actual rendering, and avoid using one large image. A user can use each asset independently elsewhere.
 - Preserve the original credits. Embedded PNGs are allowed only when present in approved source, bounded and signature checked; block arbitrary external hrefs, event handlers, scripts and unresolved filters/IDs.
 - Do not convert icons to PNG merely to split them. Prefer SVG for scalable output; retain exact geometry and backgrounds.
 

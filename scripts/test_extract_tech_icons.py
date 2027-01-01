@@ -18,6 +18,9 @@ class TechIconTests(unittest.TestCase):
                     self.assertNotIn("x",f.attrib)
                     self.assertNotIn("y",f.attrib)
         self.assertEqual(markup(rows).count('src="./assets/profile/tech-icons/'),95)
+        self.assertEqual(markup(rows).count('<p align="center">'),8)
+        self.assertNotIn("<table",markup(rows))
+        self.assertIn("&nbsp; ",markup(rows))
 
     def test_current_committed_assets_and_readme(self):
         self.assertEqual(run(False),95)
