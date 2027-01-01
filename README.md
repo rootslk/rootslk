@@ -59,24 +59,21 @@ focus:
 <img src="./assets/profile/tech-rows/row-07.svg" alt="ChatGPT, Claude, Gemini, DeepSeek, Kimi, Grok Build, Cursor, Codex, OpenManus, LangChain, LangGraph, n8n, MCP" width="100%"><br>
 <img src="./assets/profile/tech-rows/row-08.svg" alt="Figma, Eraser, Mermaid, Jira, Confluence, ClickUp, ESP32, Arduino, NFC, GPS" width="100%">
 </p>
-<h2>📊 GitHub Analytics</h2>
+<h2>GitHub Analytics &amp; Contribution Activity</h2>
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Public GitHub stats" width="48%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Top languages by repository" width="48%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/generated/dashboard-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/generated/dashboard-light.svg">
+  <img src="./assets/profile/generated/dashboard-light.svg" alt="RootSLK public-visible GitHub statistics, contribution heatmap, streaks and language distribution" width="100%">
+</picture>
 </p>
+<p align="center"><sub>Daily refresh after activation on the default branch. The map reflects activity visible on GitHub's public calendar; no private repository details are collected. <a href="./PROFILE-AUTOMATION.md">How it works</a></sub></p>
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Top languages by commit" width="48%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5&amp;utcOffset=5.5" alt="Commits by hour in Sri Lanka time" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Top languages by commit (external service)" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5&amp;utcOffset=5.5" alt="Commits by hour in Sri Lanka time (external service)" width="48%">
 </p>
+<p align="center"><sub>Commit-language and time-of-day cards are external provider estimates and may cache results.</sub></p>
 
-<h2>Contribution Activity</h2>
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=rootslk&amp;theme=default&amp;hide_border=false&amp;background=F8FCFF&amp;border=D2E5EC&amp;stroke=CBDFEA&amp;ring=265583&amp;fire=265583&amp;currStreakNum=7553B5&amp;sideNums=265583&amp;currStreakLabel=7553B5&amp;sideLabels=265583&amp;dates=116963&amp;cache_seconds=86400" alt="Contribution streak" width="495">
-</p>
-<p align="center">
-<img src="https://ghchart.rshah.org/246ca7/rootslk" alt="Public contribution heatmap" width="100%">
-</p>
-<p align="center"><sub>Cards reflect public activity. GitHub’s native calendar may include additional private activity.</sub></p>
 
 <h2>🏆 GitHub Achievements</h2>
 <p align="center"><a href="https://github.com/rootslk?achievement=pair-extraordinaire&amp;tab=achievements">🤝 Pair Extraordinaire</a> &nbsp; · &nbsp; <a href="https://github.com/rootslk?achievement=yolo&amp;tab=achievements">⚡ YOLO</a> &nbsp; · &nbsp; <a href="https://github.com/rootslk?achievement=pull-shark&amp;tab=achievements">🦈 Pull Shark</a></p>

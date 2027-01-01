@@ -1,0 +1,62 @@
+name: Profile activity refresh
+
+on:
+  push:
+    branches: [feature/profile-auto-refresh]
+    paths:
+      - scripts/**
+      - .github/workflows/profile-refresh.yml
+      - README.md
+  pull_request:
+    paths:
+      - scripts/**
+      - .github/workflows/profile-refresh.yml
+      - README.md
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Offline tests
+        run: python3 -B -m unittest discover -s scripts -p 'test_*.py'
+
+  refresh:
+    if: github.repository == 'rootslk/rootslk' && github.event.repository.private == false && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate verified public-visible activity images
+        run: python3 -B scripts/refresh_profile.py
+      - name: Commit only the two generated SVGs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- assets/profile/generated/dashboard-light.svg assets/profile/generated/dashboard-dark.svg
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh public GitHub activity"
+          git push origin HEAD:main
