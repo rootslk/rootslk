@@ -64,10 +64,10 @@ focus:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/generated/dashboard-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/generated/dashboard-light.svg">
-  <img src="./assets/profile/generated/dashboard-light.svg" alt="RootSLK public-visible GitHub statistics, contribution heatmap, streaks and language distribution" width="100%">
+  <img src="./assets/profile/generated/dashboard-light.svg" alt="RootSLK public-visible GitHub statistics, contribution heatmap, streaks, languages, achievements and published engineering notes" width="100%">
 </picture>
 </p>
-<p align="center"><sub>Daily refresh after activation on the default branch. The map reflects activity visible on GitHub's public calendar; no private repository details are collected. <a href="./PROFILE-AUTOMATION.md">How it works</a></sub></p>
+<p align="center"><sub>Daily refresh after activation on the default branch. The map reflects activity visible on GitHub's public calendar; no private repository details are collected. Profile view counts and external badges are provider estimates. <a href="./PROFILE-AUTOMATION.md">How it works</a></sub></p>
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5" alt="Top languages by commit (external service)" width="48%">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&amp;theme=github&amp;title_color=265583&amp;text_color=116963&amp;bg_color=F8FCFF&amp;border_color=D2E5EC&amp;icon_color=7553B5&amp;chart_color=7553B5&amp;utcOffset=5.5" alt="Commits by hour in Sri Lanka time (external service)" width="48%">
@@ -75,8 +75,8 @@ focus:
 <p align="center"><sub>Commit-language and time-of-day cards are external provider estimates and may cache results.</sub></p>
 
 
-<h2>🏆 GitHub Achievements</h2>
-<p align="center"><a href="https://github.com/rootslk?achievement=pair-extraordinaire&amp;tab=achievements">🤝 Pair Extraordinaire</a> &nbsp; · &nbsp; <a href="https://github.com/rootslk?achievement=yolo&amp;tab=achievements">⚡ YOLO</a> &nbsp; · &nbsp; <a href="https://github.com/rootslk?achievement=pull-shark&amp;tab=achievements">🦈 Pull Shark</a></p>
+<h2>GitHub Achievements &amp; Engineering Notes</h2>
+<p align="center">The activity dashboard above refreshes the public award labels and latest published article titles. <a href="https://github.com/rootslk?tab=achievements">View native GitHub achievements</a> &nbsp; &middot; &nbsp; <a href="https://rootslk.github.io/">Engineering portfolio</a> &nbsp; &middot; &nbsp; <a href="https://rootslk.github.io/rss.xml">Public RSS feed</a>.</p>
 
 <h2>🤝 Contributions Welcome</h2>
 <p>Feedback, ideas, bug reports and collaboration on my public demo projects are welcome.</p>
@@ -89,10 +89,3 @@ focus:
 <p align="center"><sub>Technology icons: Devicon, Simple Icons, Lobe Icons and official project artwork. See <a href="./assets/profile/ICON-CREDITS.md">asset credits</a>. Layout adapted from your GitSkins creative-dev template. All projects and metrics refer to RootSLK.</sub></p>
 
 <p align="center"><img src="./assets/profile/footer.gif" alt="Sri Lankan hills and nature footer" width="100%"></p>
-
----
-
-<p align="center">
-<img src="https://github.com/rootslk/rootslk/blob/main/assets/sustainable-cartoon-bottom.gif?raw=true" alt="2D cartoon: Nature energy to laptop to sustainable wave" width="400">
-<br><sub>🌿 Nature → Process → Sustainable Impact</sub>
-</p>

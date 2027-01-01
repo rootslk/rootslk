@@ -7,11 +7,17 @@ on:
       - scripts/**
       - .github/workflows/profile-refresh.yml
       - README.md
+      - PROFILE-AUTOMATION.md
+      - .agents/skills/**
+      - assets/**
   pull_request:
     paths:
       - scripts/**
       - .github/workflows/profile-refresh.yml
       - README.md
+      - PROFILE-AUTOMATION.md
+      - .agents/skills/**
+      - assets/**
   schedule:
     - cron: '23 0 * * *'
   workflow_dispatch:
