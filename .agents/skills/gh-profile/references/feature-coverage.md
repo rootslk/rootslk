@@ -7,9 +7,9 @@ Comparison source: the reference repository `nooblk-98/nooblk-98`, main, `.agent
 | Profile creation/setup and basic/intermediate/advanced usage | Existing public profile verified. Skill describes correct entry point, review and recovery; no duplicate repository. |
 | Themes, minimalist/professional/storytelling/recruitment templates | Established user-selected nature/futuristic identity preserved. Skill supports new preview designs without inventing professional claims. |
 | GitHub stats (stars, followers, public repos, contributions) | Active local renderer; exact public source and bounded collection. |
-| Streak and contribution heatmap | Active local renderer; corrected completed-day handling and shown range. |
+| Streak and contribution heatmap | Active local renderer; corrected completed-day handling and shown range. Preserve original external streak and heatmap cards separately. |
 | Snake animation and typing SVG | Original animated contribution trail and approved existing terminal GIF; no copied SVG/GIF or third-party snake action. Static map remains usable. |
-| Repository language charts and commit-language/time-of-day metrics | Primary language counts are independently generated; existing commit-language/time cards are external cached estimates and separately checked. Not claims of time spent or expertise. |
+| Repository language charts and commit-language/time-of-day metrics | Primary language counts are independently generated; all four original summary/repository-language/commit-language/time cards are external cached estimates and separately checked. Not claims of time spent or expertise. |
 | Profile trophies and GitHub achievements | Native public award labels generated from actual achievement page; link to native achievements, not speculative trophy heuristic or gameable earning examples. |
 | Visitor counter and follower/star badges | Existing approved providers; views are estimates. No geographic tracking, visitor counter inflation or added identity tracking. |
 | Tech stack badges and logos | 95 standalone tiles extracted from the eight owner-approved row SVGs, accessible individual alt/title, deterministic catalog and original credits. No automated inference from repos. |
