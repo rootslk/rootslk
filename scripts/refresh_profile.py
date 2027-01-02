@@ -25,7 +25,7 @@ def source_kind(url):
         return "application/json"
     if re.fullmatch(r"https://api\.github\.com/users/rootslk/repos\?per_page=100&page=(?:[1-9]|10)&type=owner", url):
         return "application/json"
-    if url in (f"https://github.com/users/{USER}/contributions", f"https://github.com/{USER}?tab=achievements"):
+    if url == f"https://github.com/{USER}?tab=achievements":
         return "text/html"
     if url == "https://rootslk.github.io/rss.xml":
         return "xml"
@@ -63,76 +63,10 @@ def safe_label(value, max_len=120):
     return value.strip()
 
 
-def ordinal(day):
-    suffix = "th" if 11 <= day % 100 <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
-    return f"{day}{suffix}"
-
-
-
 def integer(value):
     if type(value) is not int or not 0 <= value <= 100_000_000:
         raise ValueError("Invalid nonnegative count")
     return value
-
-
-class CalendarParser(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.cells = {}
-        self.tips = {}
-        self.tip_id = None
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "td" and "ContributionCalendar-day" in a.get("class", "").split() and "data-date" in a:
-            if a["id"] in self.cells:
-                raise ValueError("Duplicate cell")
-            level = int(a["data-level"])
-            if level not in range(5):
-                raise ValueError("Bad contribution level")
-            self.cells[a["id"]] = (dt.date.fromisoformat(a["data-date"]), level)
-        if tag == "tool-tip" and a.get("for"):
-            self.tip_id = a["for"]
-            if self.tip_id in self.tips:
-                raise ValueError("Duplicate tooltip")
-            self.tips[self.tip_id] = ""
-
-    def handle_data(self, data):
-        if self.tip_id:
-            self.tips[self.tip_id] += data
-
-    def handle_endtag(self, tag):
-        if tag == "tool-tip":
-            self.tip_id = None
-
-
-def calendar(text, today):
-    p = CalendarParser()
-    p.feed(text)
-    p.close()
-    days = {}
-    for key, (date, level) in p.cells.items():
-        if date > today:
-            continue
-        if date in days:
-            raise ValueError("Duplicate date")
-        tip = p.tips.get(key, "").strip()
-        m = re.fullmatch(r"(No|[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+) contributions? on (.+)\.", tip)
-        if not m:
-            raise ValueError("Missing or unknown calendar tooltip")
-        expected_date = f"{date.strftime('%B')} {ordinal(date.day)}"
-        if m[2] != expected_date:
-            raise ValueError("Calendar tooltip date mismatch")
-        count = 0 if m[1] == "No" else integer(int(m[1].replace(",", "")))
-        if (count == 0) != (level == 0):
-            raise ValueError("Calendar count/level mismatch")
-        days[date] = (count, level)
-    if not 365 <= len(days) <= 371:
-        raise ValueError("Unexpected calendar length")
-    first, last = min(days), max(days)
-    if (last - first).days + 1 != len(days) or not 0 <= (today - last).days <= 2:
-        raise ValueError("Calendar gaps or stale data")
-    return dict(sorted(days.items()))
 
 
 def collect(today):
@@ -165,10 +99,9 @@ def collect(today):
             langs[safe_label(repo["language"], 64)] += 1
     if integer(user["public_repos"]) != len(repos):
         raise ValueError("Repository count changed during fetch; retry later")
-    days = calendar(fetch(f"https://github.com/users/{USER}/contributions"), today)
     awards = achievements(fetch(f"https://github.com/{USER}?tab=achievements"))
     posts = blog_posts(fetch("https://rootslk.github.io/rss.xml"))
-    return integer(user["followers"]), len(repos), stars, langs, days, today, awards, posts
+    return integer(user["followers"]), len(repos), stars, langs, today, awards, posts
 
 
 class AchievementParser(HTMLParser):
@@ -228,85 +161,39 @@ def blog_posts(source):
     return tuple(titles)
 
 
-def streaks(days, today):
-    longest = run = 0
-    for count, _ in days.values():
-        run = run + 1 if count else 0
-        longest = max(longest, run)
-    values = list(days.values())
-    # A day still in progress does not break the current streak until tomorrow.
-    if values and next(reversed(days)) == today and values[-1][0] == 0:
-        values.pop()
-    current = 0
-    for count, _ in reversed(values):
-        if count == 0:
-            break
-        current += 1
-    return current, longest
-
-
 def escape(s):
     return html.escape(safe_label(str(s), 500), quote=True)
 
 
 def render(data, dark=False):
-    followers, repos, stars, langs, days, today, awards, posts = data
+    followers, repos, stars, langs, today, awards, posts = data
     bg, border, fg, sub = ("#101b2e", "#334966", "#eaf4ff", "#b6cbdc") if dark else ("#f8fcff", "#d2e5ec", "#224870", "#416577")
-    colors = ("#25354a", "#285f59", "#278c78", "#36b29c", "#86ddae") if dark else ("#e6eef3", "#c5ebdc", "#7bceb6", "#349f91", "#16796e")
-    current, longest = streaks(days, today)
-    total = sum(c for c, _ in days.values())
-    first, last = next(iter(days)), next(reversed(days))
-    sunday = first - dt.timedelta(days=(first.weekday() + 1) % 7)
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="820" height="477" viewBox="0 0 820 477" role="img" aria-labelledby="title desc">',
-             '<title id="title">RootSLK GitHub activity</title>',
-             f'<desc id="desc">{total} visible contributions, {repos} public repos, {followers} followers, {stars} stars; streak as of {last} is {current} days and longest streak {longest} days; {len(awards)} visible achievements.</desc>',
-             '<style>@media (prefers-reduced-motion: reduce) { .trail { display:none } } .trail { stroke-dasharray:10 990; animation:trace 20s linear infinite } @keyframes trace { to { stroke-dashoffset:-1000 } }</style>',
-             f'<rect x="1" y="1" width="818" height="475" rx="16" fill="{bg}" stroke="{border}"/>',
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="820" height="326" viewBox="0 0 820 326" role="img" aria-labelledby="title desc">',
+             '<title id="title">RootSLK public GitHub overview</title>',
+             f'<desc id="desc">{repos} public repos, {followers} followers, {stars} stars on owned public repositories; {len(awards)} visible achievements.</desc>',
+             f'<rect x="1" y="1" width="818" height="324" rx="16" fill="{bg}" stroke="{border}"/>',
              f'<g font-family="system-ui, sans-serif" fill="{fg}">']
     def text(x, y, label, size=14, color=None, weight="400"):
         parts.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color or fg}" font-weight="{weight}">{escape(label)}</text>')
-    text(24, 32, "GitHub activity | RootSLK", 20, weight="700")
-    text(24, 53, f"Calendar {first.isoformat()} to {last.isoformat()} | fetched {today.isoformat()} UTC", 12, sub)
-    for x, label, value in zip((24, 154, 284, 414, 544, 674), ("Repositories", "Followers", "Stars (owned)", "Contributions", "Streak at date", "Longest streak"), (repos, followers, stars, total, f"{current}d", f"{longest}d")):
+    text(24, 32, "Public GitHub overview | RootSLK", 20, weight="700")
+    text(24, 53, f"Fetched {today.isoformat()} UTC | public repositories only", 12, sub)
+    for x, label, value in zip((24, 290, 556), ("Public repositories", "Followers", "Stars (owned public repos)"), (repos, followers, stars)):
         text(x, 82, label, 12, sub)
         text(x, 111, value, 23, weight="700")
-    text(24, 145, "Contribution map", 15, weight="700")
-    text(584, 145, "Less", 11, sub)
-    for i, color in enumerate(colors):
-        parts.append(f'<rect x="{620+i*16}" y="136" width="11" height="11" rx="2" fill="{color}"/>' )
-    text(705, 145, "More", 11, sub)
-    coords = []
-    for date, (count, level) in days.items():
-        offset = (date - sunday).days
-        x, y = 40 + (offset // 7) * 14, 180 + (offset % 7) * 14
-        if date.day == 1:
-            text(x, 172, date.strftime("%b"), 11, sub)
-        parts.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="{colors[level]}"><title>{date}: {count} contributions</title></rect>')
-        coords.append((x + 5.5, y + 5.5))
-    # A continuous animated trail traverses the actual grid, not fabricated activity.
-    columns = collections.defaultdict(list)
-    for x, y in coords:
-        columns[x].append(y)
-    path = []
-    for i, x in enumerate(sorted(columns)):
-        for y in sorted(columns[x], reverse=bool(i % 2)):
-            path.append(f"{x:g},{y:g}")
-    if path:
-        parts.append(f'<polyline class="trail" pathLength="1000" points="{" ".join(path)}" fill="none" stroke="#9575d9" stroke-width="2.6" stroke-linecap="round" opacity="0.9"/>')
-    text(24, 292, "Primary languages of owned, non-fork public repositories", 13, weight="700")
+    text(24, 141, "Primary languages of owned, non-fork public repositories", 13, weight="700")
     lang = sorted(langs.items(), key=lambda item: (-item[1], item[0]))[:6]
     label = "  ·  ".join(f"{name[:25]} {count}" for name, count in lang) or "No language data"
-    text(24, 314, label[:112], 12, sub)
-    text(24, 336, "Visible GitHub achievements", 13, weight="700")
-    text(24, 356, " | ".join(awards)[:112] or "No public achievements displayed", 12, sub)
-    text(24, 380, "Latest published engineering notes", 13, weight="700")
+    text(24, 163, label[:112], 12, sub)
+    text(24, 187, "Visible GitHub achievements", 13, weight="700")
+    text(24, 207, " | ".join(awards)[:112] or "No public achievements displayed", 12, sub)
+    text(24, 231, "Latest published engineering notes", 13, weight="700")
     if posts:
         for index, title in enumerate(posts):
             short = title if len(title) <= 100 else title[:97] + "..."
-            text(24, 400 + index * 16, short, 12, sub)
+            text(24, 251 + index * 16, short, 12, sub)
     else:
-        text(24, 400, "No articles published in the public RSS feed yet", 12, sub)
-    text(24, 462, "Sources: GitHub public profile/repo API + public RootSLK RSS. No private repo details.", 11, sub)
+        text(24, 251, "No articles published in the public RSS feed yet", 12, sub)
+    text(24, 309, "Sources: GitHub public profile/repo API + public RootSLK RSS. No private repo details.", 11, sub)
     parts.extend(["</g>", "</svg>"])
     return ("\n".join(parts) + "\n").encode()
 
@@ -322,7 +209,7 @@ def main():
         tmp = OUTPUT / (name + ".tmp")
         tmp.write_bytes(content)
         tmp.replace(OUTPUT / name)
-    print(f"Validated public calendar, {len(data[4])} days; generated {len(outputs)} SVGs.")
+    print(f"Validated public repository metrics; generated {len(outputs)} SVGs.")
 
 
 if __name__ == "__main__":

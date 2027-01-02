@@ -36,21 +36,23 @@ class IntegrityTests(unittest.TestCase):
         for src in re.findall(r'<img\b[^>]*>', readme):
             self.assertRegex(src, r'alt="[^"]+"')
 
-    def test_original_analytics_cards_preserved(self):
+    def test_native_contribution_map_only(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         cards = (
             "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rootslk&",
             "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootslk&",
             "https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootslk&",
             "https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rootslk&",
-            "https://streak-stats.demolab.com/?user=rootslk&",
-            "https://ghchart.rshah.org/246ca7/rootslk",
         )
         decoded = html.unescape(readme)
         for card in cards:
             self.assertEqual(decoded.count('src="' + card), 1, card)
         self.assertIn("utcOffset=5.5", decoded)
-        self.assertIn("Automatically Refreshed GitHub Activity", readme)
+        self.assertNotIn("streak-stats.demolab.com", readme)
+        self.assertNotIn("ghchart.rshah.org", readme)
+        self.assertNotIn("contribution heatmap", readme.lower())
+        self.assertIn("sole contribution map", readme)
+        self.assertIn("Automatically Refreshed Public GitHub Overview", readme)
         self.assertIn("dashboard-light.svg", readme)
         self.assertIn("dashboard-dark.svg", readme)
 
@@ -74,10 +76,13 @@ class IntegrityTests(unittest.TestCase):
             self.assertNotRegex(data, rb"<script|<foreignObject|<!DOCTYPE|\bhref=")
             tree = ET.fromstring(data)
             self.assertEqual(tree.tag, f"{{{NS['s']}}}svg")
-            self.assertIn(b"prefers-reduced-motion", data)
-            days = [element.text for element in tree.findall(".//s:rect/s:title", NS)]
-            self.assertGreaterEqual(len(days), 365)
-            trees.append((tree.find("s:desc", NS).text, days))
+            self.assertNotRegex(data, rb"<polyline|<rect[^>]*><title>")
+            self.assertNotRegex(tree.find("s:desc", NS).text, r"(?i)contribution|streak|heatmap")
+            self.assertEqual(len(tree.findall(".//s:rect", NS)), 1)
+            labels = [el.text for el in tree.findall(".//s:text[@y='82']", NS)]
+            self.assertEqual(labels, ["Public repositories", "Followers", "Stars (owned public repos)"])
+            self.assertIn(b"Public repositories", data)
+            trees.append((tree.find("s:desc", NS).text, [el.text for el in tree.findall(".//s:text", NS)]))
         self.assertEqual(*trees)
 
     def test_workflow_write_guard(self):

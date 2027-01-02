@@ -25,7 +25,7 @@ The eight approved composite rows are immutable extraction sources. `assets/prof
 
 ## Measure actual value rather than add widgets
 
-Use the verified local dashboard for public-visible contribution days, public repo/follower/star totals, streak as of calendar date, language counts, public achievement names and published RSS titles. External badges are estimates and may cache. Link to the real GitHub profile, repo issues/PRs and native achievements; this is more dependable than trophy heuristics. The curated showcase is not a replacement for the user's native pinned repo selection; don't alter profile settings unless requested.
+Use the verified local dashboard for public repo/follower/star totals, language counts, public achievement names and published RSS titles. External cards and badges are estimates and may cache. Use GitHub's native contribution graph as the only contribution map/count source; do not duplicate its use in the README. Link to the real GitHub profile, repo issues/PRs and native achievements; this is more dependable than trophy heuristics. The curated showcase is not a replacement for the user's native pinned repo selection; don't alter profile settings unless requested.
 
 If an owner requests more detailed stats, agree on the exact metric first. Repo languages are not committed lines of code, public contribution totals include several event types, API event history can be incomplete, and time-of-day widget estimates aren't time worked. Do not call private APIs or ask for broad credentials to fill a chart. When a public source fails, retain the last committed dashboard, record the source date, and diagnose the provider in the next reviewed change.
 
