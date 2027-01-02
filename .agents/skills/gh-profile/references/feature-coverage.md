@@ -6,9 +6,9 @@ Comparison source: the reference repository `nooblk-98/nooblk-98`, main, `.agent
 | --- | --- |
 | Profile creation/setup and basic/intermediate/advanced usage | Existing public profile verified. Skill describes correct entry point, review and recovery; no duplicate repository. |
 | Themes, minimalist/professional/storytelling/recruitment templates | Established user-selected nature/futuristic identity preserved. Skill supports new preview designs without inventing professional claims. |
-| GitHub stats (stars, followers, public repos, contributions) | Active local renderer; exact public source and bounded collection. |
-| Streak and contribution heatmap | Active local renderer; corrected completed-day handling and shown range. Preserve original external streak and heatmap cards separately. |
-| Snake animation and typing SVG | Original animated contribution trail and approved existing terminal GIF; no copied SVG/GIF or third-party snake action. Static map remains usable. |
+| GitHub stats (stars, followers, public repos) | Active local renderer; exact public source and bounded collection. |
+| Streak and contribution heatmap | GitHub-native graph only; duplicate third-party heatmap, streak and generated calendar intentionally removed. |
+| Snake animation and typing SVG | Approved existing terminal GIF; no duplicated contribution animation or third-party snake action. |
 | Repository language charts and commit-language/time-of-day metrics | Primary language counts are independently generated; all four original summary/repository-language/commit-language/time cards are external cached estimates and separately checked. Not claims of time spent or expertise. |
 | Profile trophies and GitHub achievements | Native public award labels generated from actual achievement page; link to native achievements, not speculative trophy heuristic or gameable earning examples. |
 | Visitor counter and follower/star badges | Existing approved providers; views are estimates. No geographic tracking, visitor counter inflation or added identity tracking. |
@@ -25,7 +25,7 @@ Comparison source: the reference repository `nooblk-98/nooblk-98`, main, `.agent
 ## Provider decisions
 
 - The reference workflow runs a third-party snake action and commits broad asset globs. RootSLK's original renderer creates only two files, does not fetch private data, and verifies exact generated content. We intentionally do not install the upstream `gh-profile` external package or invent a skills-lock hash; this is a repo-local authored skill.
-- GitHub REST is the primary structured public source. GitHub calendar and achievement pages use public HTML whose markup can change and are treated as unstable, read-only sources; parsing fails closed. Do not silently switch providers or scrape private pages.
+- GitHub REST is the primary structured public source. GitHub achievement pages use public HTML whose markup can change and are treated as unstable, read-only sources; parsing fails closed. Do not silently switch providers or scrape private pages.
 - The reference's generic "how to earn" achievement descriptions and templates aren't proof. Verify actual public achievement labels and make no false metrics claims.
 - No new services or accounts were activated. An authorized public portfolio RSS feed is already published; fetching it is a read-only operation. No article creation or publication is involved.
 - Existing external metrics and badges are independent of the scheduled generation. Their uptime and caches are outside RootSLK's control. Keep the native dashboard usable without them.
@@ -41,7 +41,7 @@ The owner's uploaded full skill text (Jan 2, 2027) is the same content as the pr
 | Profile stats/pin cards and LOC/trends widgets | Native public dashboard and existing external estimates are useful. LOC and purported all-account commit totals are not currently measured. Do not infer them from repo language counts. |
 | Native GitHub pinned repositories | Existing curated public project list stays independent of account pins. Guide selection of useful, verified public projects; actual profile pin/account changes need approval. |
 | Themes, color choices and responsive layout | Preserve light RootSLK palette and dark counterpart; verify desktop/narrow viewport, contrast, grouping, alt text and keyboard links. No color-only source assertions. |
-| Typing, contribution trail and ocean animation | Approved local terminal/banner/footer preserved plus self-contained trail. Avoid a second large GIF, unsupported or duplicated animation, and remote asset URLs hardcoded to main. |
+| Typing and ocean animation | Approved local terminal/banner/footer preserved. Avoid a second large GIF, unsupported or duplicated animation, and remote asset URLs hardcoded to main. |
 | Achievement levels and earning examples | The dashboard shows public native labels only; link to GitHub for exact displayed levels. Never copy speculative earning thresholds or create fake activity. |
 | Geographic visitor data | Declined: counter is existing approximate views, not unique people or precise location; do not add geographic tracking. |
 | Technology icon generators and badges | 95 original 48×48 standalone SVG tiles under assets/profile/tech-icons, catalog and deterministic validator. README renders their separate assets in eight two-group rows; original composites and raw icons retained. Symbolic placeholders stay clearly identified in the catalog. |

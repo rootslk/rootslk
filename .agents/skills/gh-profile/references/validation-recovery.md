@@ -14,11 +14,11 @@ git diff --check
 git status --short
 ```
 
-The fixtures cover count bounds, duplicate/missing calendar days, tooltip date consistency, stale date, completed vs unfinished zero-day streak, public account/owned repository guards, malformed XML text, endpoint allowlist/redirect denial, verified achievement labels, and public blog link restrictions. Integrity checks confirm links and generated assets. A passing unit test does not prove that GitHub's live source is reachable or the final profile looks correct.
+The fixtures cover count bounds, public account/owned repository guards, malformed XML text, endpoint allowlist/redirect denial, verified achievement labels, and public blog link restrictions. Integrity checks confirm links and generated assets. A passing unit test does not prove that GitHub's live source is reachable or the final profile looks correct.
 
 ## Live public snapshot
 
-Run `python -B scripts/refresh_profile.py` only in a reviewed clone with public Internet access. It should succeed without asking for credentials. Inspect each expected SVG, ensure XML parses, source dates are contiguous and current enough, and verify total daily contributions against displayed data. Use the calendar date and fetched UTC date, not today's local date as a claim about the source. Both modes should have identical public content and different contrast colors. RSS entries must already be published; an empty feed is normal. If a private/unrelated repo or unknown redirect is detected, stop. No retry with broader token.
+Run `python -B scripts/refresh_profile.py` only in a reviewed clone with public Internet access. It should succeed without asking for credentials. Inspect each expected SVG, ensure XML parses, public metrics equal validated inputs and no contribution totals, streaks or heatmaps are present. Use the fetched UTC date, not today's local time. Verify the single native graph remains intact. Both modes should have identical public content and different contrast colors. RSS entries must already be published; an empty feed is normal. If a private/unrelated repo or unknown redirect is detected, stop. No retry with broader token.
 
 Check local image path validity, preexisting external image Content-Type and body for rate-limit/error placeholders (do not fetch visitor counter to manufacture views), public project links, and native achievement link. A public view must use GitHub's actual rendering; local SVG XML validity does not prove the GitHub proxy animates it. Inspect the PR branch README in light/dark and narrow/wide layout where available. Report any sample-only or unverified rendering.
 
@@ -36,7 +36,7 @@ Push only the feature branch. Record both push/PR CI outcomes and head SHA. A sk
 | Old image remains visible | GitHub image caches may lag. Verify exact generated blob and run time first; do not churn URLs or create fake commits. |
 | Missing/broken image | Validate tracked relative path/case. Replace broken duplicate with an already-approved asset or remove only the broken reference; review branch. |
 | Source 403/429 | Public API rate limit, source outage, or network restriction. Stop and preserve committed dashboard; no aggressive retries or PAT. |
-| Calendar/award/feed parse refusal | Verify actual public source format, add sanitized fixtures; improve parser through reviewed PR. Never treat failed parsing as zero activity. |
+| Award/feed parse refusal | Verify actual public source format, add sanitized fixtures; improve parser through reviewed PR. Never treat failed parsing as zero activity. |
 | Script completes but invalid XML | Reject and preserve old committed SVGs; run final XML parsing, test invalid source text and check both themes. |
 | Write job skipped | Expected on feature pushes and PRs. Verify default branch and event, do not widen trigger to make it run. |
 | Push fails | Respect branch protections/concurrent edits; rebase or review normally, no force-push. |
